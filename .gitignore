@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Rebuilt by scripts/build_database.py from the combined CSV
+air_quality.db
+# Original 64-file archive and generated combined CSV;
+# the three yearly CSVs in data/ are the repo copy
+data/bangladesh_daily_weather_aqi_2023_2025.csv
+data/raw/
+data/Bangladesh_64Districts_weather_Data.zip
